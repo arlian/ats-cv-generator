@@ -3,6 +3,8 @@
 An ATS-friendly CV generator with a built-in job application tracker. Fully client-side —
 your data lives in your browser's local storage, with JSON export/import as a portable backup.
 
+**Live app:** https://arlian.github.io/ats-cv-generator/
+
 ## Features
 
 - **CV Builder** - a two-pane editor (form + live A4 preview) for Contact, Professional
