@@ -4,6 +4,7 @@ import { FileText, KanbanSquare, Download, Upload, FileSignature } from 'lucide-
 import { useAppData } from '../store/AppDataContext';
 import { buildExportFile, downloadTextFile, parseImportFile } from '../store/storage';
 import ConfirmDialog from './ConfirmDialog';
+import ThemeToggle from './ThemeToggle';
 
 export default function TopBar() {
   const { data, importData } = useAppData();
@@ -66,6 +67,7 @@ export default function TopBar() {
         </nav>
       </div>
       <div className="top-bar-actions">
+        <ThemeToggle />
         <button type="button" className="btn" onClick={handleImportClick}>
           <Upload size={15} aria-hidden="true" />
           Import
